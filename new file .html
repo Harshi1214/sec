@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+        }
+        .container {
+            border: 2px solid #333;
+            width: 40%;
+            padding: 20px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #444;
+        }
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            grid-gap: 12px;
+        }
+        label {
+            font-weight: bold;
+            margin-top: 6px;
+        }
+        input[type="text"], 
+        input[type="email"], 
+        input[type="password"] {
+            padding: 8px;
+            border: 1px solid #aaa;
+            border-radius: 6px;
+            width: 95%;
+        }
+        .gender, .hobbies {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        button {
+            grid-column: span 2;
+            padding: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            background: #0077cc;
+            border: none;
+            color: white;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        button:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Student Registration Form</h2>
+        <form class="form-grid">
+            <!-- Name -->
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <!-- Email -->
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <!-- Gender -->
+            <label>Gender</label>
+            <div class="gender">
+                <input type="radio" id="male" name="gender" value="Male"> <label for="male">Male</label>
+                <input type="radio" id="female" name="gender" value="Female"> <label for="female">Female</label>
+            </div>
+
+            <!-- Hobbies -->
+            <label>Hobbies</label>
+            <div class="hobbies">
+                <input type="checkbox" id="reading" name="hobby" value="Reading"> <label for="reading">Reading</label>
+                <input type="checkbox" id="sports" name="hobby" value="Sports"> <label for="sports">Sports</label>
+                <input type="checkbox" id="music" name="hobby" value="Music"> <label for="music">Music</label>
+            </div>
+
+            <!-- Password -->
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter password">
+
+            <!-- Submit -->
+            <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
